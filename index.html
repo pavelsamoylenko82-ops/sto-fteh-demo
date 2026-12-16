@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0B0B0D">
+<meta name="theme-color" content="#0B0B0E">
 <title>Ф-Тех (F-TECH SERVICE) — автотехцентр в Борисове, ул. Чаловской, 41Ж</title>
 <meta name="description" content="Автотехцентр F-TECH в Борисове: ТО, тормоза и ходовая, двигатель и ГБЦ, дизель и гибриды, компьютерная и выездная диагностика, коммерческий транспорт. Нормочас 40–80 Br. Гарантия на работы. +375 (44) 767-81-36.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 3 42 13.5v21L24 45 6 34.5v-21z' fill='%23D91E2A'/%3E%3Cpath d='M18 16h13v4h-8.5v4H30v4h-7.5v7H18z' fill='%230B0B0D'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 3 42 13.5v21L24 45 6 34.5v-21z' fill='%23E11D2E'/%3E%3Cpath d='M18 16h13v4h-8.5v4H30v4h-7.5v7H18z' fill='%230B0B0E'/%3E%3C/svg%3E">
+<link rel="preload" href="./assets/fonts/oswald-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -17,29 +16,33 @@
 <header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="F-TECH SERVICE — на главную">
-      <svg class="brand-mark" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
-        <path d="M24 2.5 42.5 13v21.5L24 45.5 5.5 34.5V13z" fill="#D91E2A"/>
-        <path d="M17.5 15.5h13v4.2h-8.4v3.9h7.4v4.2h-7.4v7.4h-4.6z" fill="#0B0B0D"/>
+      <svg class="brand-mark" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+        <path d="M24 2.5 42.5 13v21.5L24 45.5 5.5 34.5V13z" fill="#E11D2E"/>
+        <path d="M17.5 15.5h13v4.2h-8.4v3.9h7.4v4.2h-7.4v7.4h-4.6z" fill="#0B0B0E"/>
       </svg>
       <span class="brand-text">
         <strong>F-TECH</strong>
-        <span>SERVICE</span>
+        <small>SERVICE · БОРИСОВ</small>
       </span>
     </a>
 
-    <nav class="header-nav" aria-label="Основная навигация">
+    <nav class="desktop-nav" aria-label="Основная навигация">
       <a href="#services">Услуги</a>
       <a href="#calc">Калькулятор</a>
       <a href="#reviews">Отзывы</a>
       <a href="#contacts">Контакты</a>
     </nav>
 
-    <div class="header-meta">
-      <span class="header-hours">Пн–Пт 9–21 · Сб–Вс 10–18</span>
-      <a class="header-phone" href="tel:+375447678136">+375 (44) 767-81-36</a>
+    <div class="header-actions">
+      <div class="header-meta">
+        <span class="header-hours">Пн–Пт 9–21 · Сб–Вс 10–18</span>
+        <a class="header-phone" href="tel:+375447678136">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+          +375 (44) 767-81-36
+        </a>
+      </div>
+      <a class="btn btn-primary btn-sm header-cta" href="#booking">Записаться</a>
     </div>
-
-    <a class="btn btn-primary header-cta" href="#booking">Записаться</a>
   </div>
 </header>
 
@@ -47,47 +50,79 @@
 
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
-    <picture class="hero-bg" aria-hidden="true">
-      <source srcset="./assets/hero.webp" type="image/webp">
-      <img src="./assets/hero.jpg" alt="" width="1600" height="700" fetchpriority="high">
-    </picture>
-    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.95 6.26L22 9.27l-5 4.87 1.18 6.86L12 17.77 5.82 21l1.18-6.86-5-4.87 7.05-1.01z" fill="currentColor"/></svg>
+          <span><b>Яндекс.Карты 5.0</b> · 32 оценки</span>
+          <span class="badge-sep" aria-hidden="true"></span>
+          <span>г. Борисов, ул. Чаловской, 41Ж</span>
+        </p>
 
-    <div class="wrap hero-inner">
-      <p class="hero-badge">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.95 6.26L22 9.27l-5 4.87 1.18 6.86L12 17.77 5.82 21l1.18-6.86-5-4.87 7.05-1.01z" fill="currentColor"/></svg>
-        Яндекс.Карты 5.0 · 32 оценки · г. Борисов, ул. Чаловской, 41Ж
-      </p>
+        <h1 id="hero-title">Автотехцентр <span class="accent-word">F-TECH</span> — ремонт легковых, дизельных, гибридных и коммерческих авто</h1>
 
-      <h1 id="hero-title">Автотехцентр F-TECH — ремонт легковых, дизельных, гибридных и коммерческих авто</h1>
+        <p class="hero-lead">Бокс на Чаловской, 41Ж. Двигатель, ГБЦ, сцепление, ходовая, тормоза, компьютерная и выездная диагностика. Работаем с 09:00 до 21:00 по будням.</p>
 
-      <ul class="hero-facts" aria-label="Ключевые условия">
-        <li>Нормочас 40–80 Br</li>
-        <li>Гарантия на работы</li>
-        <li>Безнал и договор для юрлиц</li>
-        <li>Выездная диагностика</li>
-      </ul>
+        <ul class="hero-facts" aria-label="Ключевые условия">
+          <li class="hero-fact">
+            <span class="fact-label">Нормочас</span>
+            <span class="fact-value">40–80 Br</span>
+          </li>
+          <li class="hero-fact">
+            <span class="fact-label">Гарантия</span>
+            <span class="fact-value">на работы</span>
+          </li>
+          <li class="hero-fact">
+            <span class="fact-label">Оплата</span>
+            <span class="fact-value">безнал, юрлица</span>
+          </li>
+          <li class="hero-fact">
+            <span class="fact-label">Выезд</span>
+            <span class="fact-value">диагностика</span>
+          </li>
+        </ul>
 
-      <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#calc">Рассчитать стоимость</a>
-        <a class="btn btn-ghost btn-lg" href="#booking">Оставить заявку</a>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#calc">Рассчитать стоимость</a>
+          <a class="btn btn-ghost" href="#booking">Оставить заявку</a>
+        </div>
+        <p class="hero-hint">Если линия занята — заявка сразу уходит мастеру в Telegram.</p>
       </div>
-      <p class="hero-hint">Если линия занята — заявка сразу уходит мастеру в Telegram.</p>
+
+      <figure class="hero-media">
+        <div class="hero-photo">
+          <picture>
+            <source srcset="./assets/box-lift.webp" type="image/webp">
+            <img src="./assets/box-lift.jpg" alt="Автомобиль на подъёмнике в боксе F-TECH с сотовым LED-освещением" width="900" height="1600" fetchpriority="high">
+          </picture>
+          <span class="hero-media-badge">Бокс с подъёмником и LED-сотами</span>
+        </div>
+        <figcaption>
+          <span>Чаловской, 41Ж · Борисов</span>
+          <span>Фото из бокса</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
   <!-- SERVICES -->
-  <section class="section" id="services" aria-labelledby="services-title">
+  <section class="section section-raised services" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="services-title">Направления и базовый прайс</h2>
-        <p class="section-lead">Цены за работу без запчастей, в BYN. Остальные работы считаем по нормочасу 40–80 Br и называем сумму до начала ремонта.</p>
+      <div class="split-head">
+        <div class="section-title">
+          <p class="eyebrow">Направления</p>
+          <h2 id="services-title">Базовый прайс на работы</h2>
+        </div>
+        <p class="section-lead">Цены за работу без запчастей, в BYN. Всё, чего нет в списке, считаем по нормочасу 40–80 Br и называем сумму до начала ремонта.</p>
       </div>
 
       <div class="srv-grid">
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 14h16v3a1 1 0 0 1-1 1h-1.5v1.5a1.5 1.5 0 0 1-3 0V18h-5v1.5a1.5 1.5 0 0 1-3 0V18H5a1 1 0 0 1-1-1zm1.6-6.2A2 2 0 0 1 7.5 6.5h9a2 2 0 0 1 1.9 1.3L20 12H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 14h16v3a1 1 0 0 1-1 1h-1.5v1.5a1.5 1.5 0 0 1-3 0V18h-5v1.5a1.5 1.5 0 0 1-3 0V18H5a1 1 0 0 1-1-1zm1.6-6.2A2 2 0 0 1 7.5 6.5h9a2 2 0 0 1 1.9 1.3L20 12H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="srv-tag">01</span>
           </div>
           <h3>ТО и регламент</h3>
           <ul class="srv-price">
@@ -99,8 +134,11 @@
         </article>
 
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <span class="srv-tag">02</span>
           </div>
           <h3>Тормоза и ходовая</h3>
           <ul class="srv-price">
@@ -112,8 +150,11 @@
         </article>
 
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 13v-2h2l2-3h7l2 3h3v2h-2v4h-3v-2H8v2H5v-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7.2" cy="16.4" r="1.2" fill="currentColor"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 13v-2h2l2-3h7l2 3h3v2h-2v4h-3v-2H8v2H5v-4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="7.2" cy="16.4" r="1.2" fill="currentColor"/></svg>
+            </span>
+            <span class="srv-tag">03</span>
           </div>
           <h3>Двигатель и ГБЦ</h3>
           <ul class="srv-price">
@@ -125,23 +166,29 @@
         </article>
 
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 12h2l1.5-3 2 6 1.5-3h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6.5 12h2l1.5-3 2 6 1.5-3h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="srv-tag">04</span>
           </div>
           <h3>Дизель, гибриды, диагностика</h3>
           <ul class="srv-price">
             <li><span>Компьютерная диагностика</span><b>от 40 Br</b></li>
             <li><span>Выездная диагностика</span><b>по адресу</b></li>
-            <li><span>Диагностика гибридов и дизеля</span><b>по нормочасу</b></li>
+            <li><span>Гибриды и дизель</span><b>по нормочасу</b></li>
           </ul>
           <p class="srv-note">Считываем ошибки по всем блокам, смотрим параметры в движении, объясняем причину, а не только код.</p>
         </article>
 
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M2.5 15.5V10a1 1 0 0 1 1-1h8l3 2.5h6a1 1 0 0 1 1 1v3h-2.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="16.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="16.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M2.5 15.5V10a1 1 0 0 1 1-1h8l3 2.5h6a1 1 0 0 1 1 1v3h-2.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="7" cy="16.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="16.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <span class="srv-tag">05</span>
           </div>
-          <h3>Коммерческий и грузовой транспорт</h3>
+          <h3>Коммерческий и грузовой</h3>
           <ul class="srv-price">
             <li><span>ТО микроавтобусов, фургонов</span><b>по нормочасу</b></li>
             <li><span>Ходовая, тормоза, рессоры</span><b>по нормочасу</b></li>
@@ -151,8 +198,11 @@
         </article>
 
         <article class="srv-card">
-          <div class="srv-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 19l7-7M14.5 9.5l-2-2 3-3 2 2zM3.5 17.5l3 3-2 1.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 15c1.5 0 3 1.5 3 3s-1.5 2-3 2-3-.5-3-2 1.5-3 3-3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <div class="srv-top">
+            <span class="srv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 19l7-7M14.5 9.5l-2-2 3-3 2 2zM3.5 17.5l3 3-2 1.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17 15c1.5 0 3 1.5 3 3s-1.5 2-3 2-3-.5-3-2 1.5-3 3-3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <span class="srv-tag">06</span>
           </div>
           <h3>Сварка и промывка отопителя</h3>
           <ul class="srv-price">
@@ -169,9 +219,12 @@
   <!-- CALCULATOR -->
   <section class="section section-alt" id="calc" aria-labelledby="calc-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="calc-title">Калькулятор стоимости</h2>
-        <p class="section-lead">Тип авто и работы. Сумма ориентировочная: точную называем после осмотра, до начала работ.</p>
+      <div class="split-head">
+        <div class="section-title">
+          <p class="eyebrow">Калькулятор</p>
+          <h2 id="calc-title">Стоимость работ</h2>
+        </div>
+        <p class="section-lead">Выберите тип авто и работы. Сумма ориентировочная: точную называем после осмотра, до начала работ.</p>
       </div>
 
       <div class="calc-grid">
@@ -197,7 +250,7 @@
         </div>
 
         <aside class="calc-summary" aria-label="Сводка расчёта">
-          <p class="sum-title">Сводка расчёта</p>
+          <p class="calc-label">Сводка расчёта</p>
           <ul class="sum-list" id="sumList">
             <li class="sum-empty">Ничего не выбрано</li>
           </ul>
@@ -214,114 +267,121 @@
   </section>
 
   <!-- GALLERY -->
-  <section class="section" id="works" aria-labelledby="works-title">
+  <section class="section gallery" id="works" aria-labelledby="works-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="works-title">Реальные фото из бокса</h2>
+      <div class="split-head">
+        <div class="section-title">
+          <p class="eyebrow">Фото из бокса</p>
+          <h2 id="works-title">Как это выглядит на деле</h2>
+        </div>
         <p class="section-lead">Съёмка на территории на ул. Чаловской, 41Ж. Ни одного стокового кадра.</p>
       </div>
 
       <div class="gal-grid">
-        <figure class="gal-item gal-wide">
+        <figure class="gal-item">
           <picture>
             <source srcset="./assets/box-lift.webp" type="image/webp">
             <img src="./assets/box-lift.jpg" alt="Автомобиль на подъёмнике в боксе с сотовым LED-освещением" width="900" height="1600" loading="lazy">
           </picture>
-          <figcaption>Бокс с подъёмником и LED-сотами</figcaption>
+          <figcaption><span>Бокс с LED-сотами</span><span>01</span></figcaption>
         </figure>
         <figure class="gal-item">
           <picture>
             <source srcset="./assets/diag.webp" type="image/webp">
             <img src="./assets/diag.jpg" alt="Компьютерная диагностика автомобиля сканером" width="900" height="1600" loading="lazy">
           </picture>
-          <figcaption>Компьютерная диагностика</figcaption>
+          <figcaption><span>Компьютерная диагностика</span><span>02</span></figcaption>
         </figure>
         <figure class="gal-item">
           <picture>
             <source srcset="./assets/oil.webp" type="image/webp">
             <img src="./assets/oil.jpg" alt="Замена масла и регламентное ТО" width="900" height="1600" loading="lazy">
           </picture>
-          <figcaption>ТО и замена масла</figcaption>
+          <figcaption><span>ТО и замена масла</span><span>03</span></figcaption>
         </figure>
         <figure class="gal-item">
           <picture>
             <source srcset="./assets/engine-1.webp" type="image/webp">
             <img src="./assets/engine-1.jpg" alt="Ремонт двигателя, разборка агрегата" width="900" height="1600" loading="lazy">
           </picture>
-          <figcaption>Ремонт двигателя</figcaption>
+          <figcaption><span>Ремонт двигателя</span><span>04</span></figcaption>
         </figure>
         <figure class="gal-item">
           <picture>
             <source srcset="./assets/engine-2.webp" type="image/webp">
             <img src="./assets/engine-2.jpg" alt="Ремонт головки блока цилиндров" width="738" height="1600" loading="lazy">
           </picture>
-          <figcaption>ГБЦ на разборке</figcaption>
+          <figcaption><span>ГБЦ на разборке</span><span>05</span></figcaption>
         </figure>
         <figure class="gal-item">
           <picture>
             <source srcset="./assets/commercial.webp" type="image/webp">
             <img src="./assets/commercial.jpg" alt="Микроавтобус на подъёмнике, ремонт коммерческого транспорта" width="900" height="1600" loading="lazy">
           </picture>
-          <figcaption>Коммерческий транспорт на подъёмнике</figcaption>
+          <figcaption><span>Коммерческий транспорт</span><span>06</span></figcaption>
         </figure>
       </div>
-
-      <figure class="gal-strip">
-        <picture>
-          <source srcset="./assets/box-work.webp" type="image/webp">
-          <img src="./assets/box-work.jpg" alt="Работа мастера в боксе, красный акцент освещения" width="900" height="1600" loading="lazy">
-        </picture>
-        <figcaption>Очередная машина в работе — без съёмки «специально для сайта»</figcaption>
-      </figure>
     </div>
   </section>
 
   <!-- REVIEWS -->
-  <section class="section section-alt" id="reviews" aria-labelledby="reviews-title">
+  <section class="section section-alt reviews" id="reviews" aria-labelledby="reviews-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="reviews-title">Отзывы с Яндекс.Карт</h2>
-        <p class="section-lead">
-          5.0 из 5 при 32 оценках и 29 отзывах. Персонал, ремонт и время ожидания — 100% положительных.
-          <a class="inline-link" href="https://yandex.by/maps/org/f_tekh/46106753058/reviews/" target="_blank" rel="noopener">Все отзывы на Картах</a>
-        </p>
+      <div class="split-head">
+        <div class="section-title">
+          <p class="eyebrow">Яндекс.Карты</p>
+          <h2 id="reviews-title">Отзывы клиентов</h2>
+        </div>
+        <p class="section-lead">5.0 из 5 при 32 оценках и 29 отзывах. Персонал, ремонт и время ожидания — 100% положительных. <a class="inline-link" href="https://yandex.by/maps/org/f_tekh/46106753058/reviews/" target="_blank" rel="noopener">Все отзывы на Картах</a></p>
       </div>
 
       <div class="rev-grid">
         <article class="rev-card">
           <header class="rev-head">
-            <p class="rev-name">Вадим С.</p>
-            <p class="rev-date">21 октября 2026</p>
+            <div>
+              <p class="rev-author">Вадим С.</p>
+              <p class="rev-date">21 октября 2026</p>
+            </div>
+            <p class="rev-score" aria-label="Оценка 5 из 5">5.0</p>
           </header>
-          <p class="rev-stars" aria-label="Оценка 5 из 5">★★★★★</p>
-          <blockquote>Обратился из-за слабого обдува и холодного воздуха. Мастер провёл диагностику, определил забитый радиатор и предложил именно аппаратную промывку. Работу выполнили аккуратно: подключили аппарат, ничего не разлили, панель не разбирали. Обдув усилился, температура в норме. Спасибо за гарантию на услугу.</blockquote>
+          <p class="rev-stars" aria-hidden="true">★★★★★</p>
+          <blockquote class="rev-text">Обратился из-за слабого обдува и холодного воздуха. Мастер провёл диагностику, определил забитый радиатор и предложил именно аппаратную промывку. Работу выполнили аккуратно: подключили аппарат, ничего не разлили, панель не разбирали. Обдув усилился, температура в норме. Спасибо за гарантию на услугу.</blockquote>
         </article>
 
         <article class="rev-card">
           <header class="rev-head">
-            <p class="rev-name">Глеб Комадей</p>
-            <p class="rev-date">27 августа 2026</p>
+            <div>
+              <p class="rev-author">Глеб Комадей</p>
+              <p class="rev-date">27 августа 2026</p>
+            </div>
+            <p class="rev-score" aria-label="Оценка 5 из 5">5.0</p>
           </header>
-          <p class="rev-stars" aria-label="Оценка 5 из 5">★★★★★</p>
-          <blockquote>Приезжал на Пежо 308 т9 для замены сцепления и стандартного обслуживания: масло и расходники. Сделали чётко и в оговоренные сроки. Мастера вежливые, все нюансы согласовывают заранее, к машине относятся бережно. Буду обращаться и дальше.</blockquote>
+          <p class="rev-stars" aria-hidden="true">★★★★★</p>
+          <blockquote class="rev-text">Приезжал на Пежо 308 т9 для замены сцепления и стандартного обслуживания: масло и расходники. Сделали чётко и в оговоренные сроки. Мастера вежливые, все нюансы согласовывают заранее, к машине относятся бережно. Буду обращаться и дальше.</blockquote>
         </article>
 
         <article class="rev-card">
           <header class="rev-head">
-            <p class="rev-name">ARTSEM K.</p>
-            <p class="rev-date">10 октября 2026</p>
+            <div>
+              <p class="rev-author">ARTSEM K.</p>
+              <p class="rev-date">10 октября 2026</p>
+            </div>
+            <p class="rev-score" aria-label="Оценка 5 из 5">5.0</p>
           </header>
-          <p class="rev-stars" aria-label="Оценка 5 из 5">★★★★★</p>
-          <blockquote>Оперативно заменили ступичный подшипник, продиагностировали ходовую, указали на детали, требующие замены.</blockquote>
+          <p class="rev-stars" aria-hidden="true">★★★★★</p>
+          <blockquote class="rev-text">Оперативно заменили ступичный подшипник, продиагностировали ходовую, указали на детали, требующие замены.</blockquote>
         </article>
 
         <article class="rev-card rev-card-accent">
           <header class="rev-head">
-            <p class="rev-name">алекс а.</p>
-            <p class="rev-date">7 июля 2026</p>
+            <div>
+              <p class="rev-author">алекс а.</p>
+              <p class="rev-date">7 июля 2026</p>
+            </div>
+            <p class="rev-score" aria-label="Оценка 5 из 5">5.0</p>
           </header>
-          <p class="rev-stars" aria-label="Оценка 5 из 5">★★★★★</p>
-          <blockquote>Выручили в выходной день и притянули машину на тросу. Оперативно помогли с ремонтом кулисы и тяг, сделали быстро и помогли с запчастями.</blockquote>
+          <p class="rev-stars" aria-hidden="true">★★★★★</p>
+          <blockquote class="rev-text">Выручили в выходной день и притянули машину на тросу. Оперативно помогли с ремонтом кулисы и тяг, сделали быстро и помогли с запчастями.</blockquote>
         </article>
       </div>
 
@@ -330,92 +390,110 @@
   </section>
 
   <!-- BOOKING -->
-  <section class="section" id="booking" aria-labelledby="booking-title">
-    <div class="wrap booking-wrap">
+  <section class="section booking" id="booking" aria-labelledby="booking-title">
+    <div class="wrap booking-grid">
       <div class="booking-copy">
-        <h2 class="section-title" id="booking-title">Запись в сервис</h2>
+        <p class="eyebrow">Запись</p>
+        <h2 id="booking-title">Запись в сервис</h2>
         <p class="section-lead">Мастера часто на подъёмнике и не всегда успевают взять трубку — заявка с сайта сразу падает в Telegram с маркой авто и списком работ.</p>
 
-        <div class="after-steps">
-          <p class="after-title">Что дальше</p>
-          <ol class="after-list">
-            <li>Заявка приходит мастеру в Telegram</li>
-            <li>Перезваниваем, уточняем симптом и свободное время</li>
-            <li>Называем сумму до начала ремонта и записываем в бокс</li>
-          </ol>
-        </div>
+        <p class="booking-subtitle">Что дальше</p>
+        <ol class="booking-points">
+          <li>Заявка приходит мастеру в Telegram</li>
+          <li>Перезваниваем, уточняем симптом и свободное время</li>
+          <li>Называем сумму до начала ремонта и записываем в бокс</li>
+        </ol>
 
-        <div class="booking-contacts">
-          <a class="bc-phone" href="tel:+375447678136">+375 (44) 767-81-36</a>
-          <span class="bc-addr">Борисов, ул. Чаловской, 41Ж</span>
-          <span class="bc-hours">Пн–Пт 09:00–21:00 · Сб–Вс 10:00–18:00</span>
-        </div>
+        <a class="booking-phone" href="tel:+375447678136">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+          +375 (44) 767-81-36
+        </a>
+        <p class="booking-meta">Борисов, ул. Чаловской, 41Ж · Пн–Пт 09:00–21:00 · Сб–Вс 10:00–18:00</p>
       </div>
 
-      <form class="booking-form" id="bookingForm" novalidate>
-        <input type="hidden" id="fServices" name="services" value="">
-        <input type="hidden" id="fType" name="type" value="Легковой">
+      <div class="booking-panel">
+        <form class="form" id="bookingForm" novalidate>
+          <input type="hidden" id="fServices" name="services" value="">
+          <input type="hidden" id="fType" name="type" value="Легковой">
 
-        <label class="field">
-          <span>Имя</span>
-          <input id="fName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
-        </label>
+          <label class="field">
+            <span class="field-label">Имя</span>
+            <input class="field-input" id="fName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+          </label>
 
-        <label class="field">
-          <span>Телефон</span>
-          <input id="fPhone" name="phone" type="tel" placeholder="+375 (XX) XXX-XX-XX" autocomplete="tel" inputmode="tel" required>
-        </label>
+          <label class="field">
+            <span class="field-label">Телефон</span>
+            <input class="field-input" id="fPhone" name="phone" type="tel" placeholder="+375 (XX) XXX-XX-XX" autocomplete="tel" inputmode="tel" required>
+          </label>
 
-        <label class="field">
-          <span>Марка и модель</span>
-          <input id="fCar" name="car" type="text" placeholder="Например, VW Passat B7 2.0 TDI" autocomplete="off" required>
-        </label>
+          <label class="field field-full">
+            <span class="field-label">Марка и модель</span>
+            <input class="field-input" id="fCar" name="car" type="text" placeholder="Например, VW Passat B7 2.0 TDI" autocomplete="off" required>
+          </label>
 
-        <label class="field">
-          <span>Выбранные работы / комментарий</span>
-          <textarea id="fComment" name="comment" rows="4" placeholder="Что беспокоит, удобное время"></textarea>
-        </label>
+          <label class="field field-full">
+            <span class="field-label">Выбранные работы / комментарий</span>
+            <textarea class="field-input field-textarea" id="fComment" name="comment" rows="3" placeholder="Что беспокоит, удобное время"></textarea>
+          </label>
 
-        <button class="btn btn-primary btn-lg btn-block" type="submit">Отправить заявку</button>
-        <p class="form-note">Демо-режим: заявка не уходит, но показываем ровно так, как она уйдёт в Telegram-бот.</p>
-      </form>
+          <button class="btn btn-primary form-submit" type="submit">Отправить заявку</button>
+          <p class="form-privacy">Демо-режим: заявка не уходит, но показываем ровно так, как она уйдёт в Telegram-бот.</p>
+        </form>
+      </div>
     </div>
   </section>
 
   <!-- CONTACTS -->
-  <section class="section section-alt contacts" id="contacts" aria-labelledby="contacts-title">
+  <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
     <div class="wrap">
-      <h2 class="section-title" id="contacts-title">Контакты</h2>
+      <div class="split-head">
+        <div class="section-title">
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">Как нас найти</h2>
+        </div>
+        <p class="section-lead">ул. Чаловской, 41Ж, Борисов, Минская область. Заезд с улицы, рядом парковки.</p>
+      </div>
 
-      <div class="contacts-grid">
-        <div class="contact-col contact-col-wide">
-          <p class="contact-label">Адрес</p>
-          <p class="contact-value">г. Борисов, ул. Чаловской, 41Ж</p>
-          <p class="contact-sub">Минская область. Рядом парковки, заезд с улицы.</p>
-          <a class="btn btn-ghost contact-btn" href="https://yandex.by/maps/org/f_tekh/46106753058/" target="_blank" rel="noopener">Построить маршрут в Яндекс.Картах</a>
+      <div class="contact-grid">
+        <div class="address-card">
+          <p class="eyebrow">Адрес</p>
+          <h3>г. Борисов,<br>ул. Чаловской, 41Ж</h3>
+          <p class="address-full">Автотехцентр F-TECH. Рядом парковки, заезд с улицы. Ориентир — улица Люси Чаловской, ~330 м.</p>
+
+          <div class="address-meta">
+            <div>
+              <span class="meta-label">График</span>
+              <span class="meta-value">Пн–Пт 09:00–21:00<br>Сб–Вс 10:00–18:00</span>
+            </div>
+            <div>
+              <span class="meta-label">Телефон</span>
+              <span class="meta-value"><a href="tel:+375447678136">+375 (44) 767-81-36</a></span>
+            </div>
+          </div>
+
+          <div class="address-actions">
+            <a class="btn btn-primary" href="https://yandex.by/maps/org/f_tekh/46106753058/" target="_blank" rel="noopener">Построить маршрут</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/incar_bel/" target="_blank" rel="noopener">@incar_bel</a>
+          </div>
+          <p class="route-note">Открывает карточку организации в Яндекс.Картах.</p>
         </div>
 
-        <div class="contact-col">
-          <p class="contact-label">Телефон</p>
-          <a class="contact-phone" href="tel:+375447678136">+375 (44) 767-81-36</a>
-          <p class="contact-sub"><a class="inline-link" href="https://www.instagram.com/incar_bel/" target="_blank" rel="noopener">Instagram @incar_bel</a></p>
-        </div>
-
-        <div class="contact-col">
-          <p class="contact-label">График</p>
-          <p class="contact-value">Пн–Пт 09:00–21:00</p>
-          <p class="contact-value">Сб–Вс 10:00–18:00</p>
-          <p class="contact-sub">Без обеда.</p>
-        </div>
-
-        <div class="contact-col">
-          <p class="contact-label">Оплата и условия</p>
+        <div class="contact-side">
+          <h3>Условия</h3>
           <ul class="contact-list">
-            <li>Картой и наличными</li>
+            <li>Оплата картой и наличными</li>
             <li>Безнал и договор для юрлиц</li>
             <li>Wi-Fi и парковка</li>
             <li>Гарантия на работы</li>
+            <li>Выездная диагностика по адресу</li>
+            <li>Обслуживание автопарков по договору</li>
           </ul>
+          <div>
+            <a class="social-btn" href="tel:+375447678136">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+              Позвонить
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -423,30 +501,53 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true">
-        <path d="M24 2.5 42.5 13v21.5L24 45.5 5.5 34.5V13z" fill="#D91E2A"/>
-        <path d="M17.5 15.5h13v4.2h-8.4v3.9h7.4v4.2h-7.4v7.4h-4.6z" fill="#0B0B0D"/>
-      </svg>
-      <span class="footer-name">F-TECH <b>SERVICE</b></span>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand">
+        <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+          <path d="M24 2.5 42.5 13v21.5L24 45.5 5.5 34.5V13z" fill="#E11D2E"/>
+          <path d="M17.5 15.5h13v4.2h-8.4v3.9h7.4v4.2h-7.4v7.4h-4.6z" fill="#0B0B0E"/>
+        </svg>
+        <strong>F-TECH SERVICE</strong>
+      </div>
+      <p class="footer-note">Автотехцентр в Борисове. ТО, двигатель, ГБЦ, сцепление, тормоза и ходовая, дизель и гибриды, коммерческий транспорт.</p>
     </div>
 
-    <div class="footer-links">
-      <a href="tel:+375447678136">+375 (44) 767-81-36</a>
-      <a href="https://www.instagram.com/incar_bel/" target="_blank" rel="noopener">@incar_bel</a>
-      <a href="https://yandex.by/maps/org/f_tekh/46106753058/" target="_blank" rel="noopener">Яндекс.Карты</a>
+    <div>
+      <p class="footer-title">Разделы</p>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="#services">Услуги и прайс</a>
+        <a href="#calc">Калькулятор</a>
+        <a href="#works">Фото из бокса</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Запись</a>
+      </nav>
     </div>
 
-    <p class="footer-addr">г. Борисов, ул. Чаловской, 41Ж · Пн–Пт 09:00–21:00 · Сб–Вс 10:00–18:00</p>
-    <p class="footer-demo">Демо-концепт сайта для автотехцентра Ф-Тех</p>
+    <div>
+      <p class="footer-title">Контакты</p>
+      <div class="footer-contacts">
+        <a href="tel:+375447678136">+375 (44) 767-81-36</a>
+        <a href="https://www.instagram.com/incar_bel/" target="_blank" rel="noopener">Instagram @incar_bel</a>
+        <a href="https://yandex.by/maps/org/f_tekh/46106753058/" target="_blank" rel="noopener">Яндекс.Карты</a>
+        <span>г. Борисов, ул. Чаловской, 41Ж</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <span>Демо-концепт сайта для автотехцентра Ф-Тех</span>
+    <span>Пн–Пт 09:00–21:00 · Сб–Вс 10:00–18:00</span>
   </div>
 </footer>
 
 <!-- mobile action bar -->
 <div class="mobile-bar" aria-label="Быстрые действия">
-  <a class="btn btn-ghost" href="tel:+375447678136">Позвонить</a>
-  <a class="btn btn-primary" href="#booking">Записаться</a>
+  <a class="mobile-bar-item" href="tel:+375447678136">
+    <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+    Позвонить
+  </a>
+  <a class="mobile-bar-item is-accent" href="#booking">Записаться</a>
 </div>
 
 <!-- confirmation modal -->
