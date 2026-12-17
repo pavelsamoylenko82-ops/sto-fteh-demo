@@ -4,14 +4,14 @@
 
   /* ---------- ДАННЫЕ КАЛЬКУЛЯТОРА ----------
      Цены — только те, что организация сама указала на Яндекс.Картах.
-     Всё остальное «от 40 Br» = ставка нормочаса, помечено как ориентир. */
+     Всё остальное «от 40 BYN» = ставка нормочаса, помечено как ориентир. */
   var TYPES = {
     passenger: { label: 'Легковой' },
     commercial: { label: 'Коммерческий' },
     diesel: { label: 'Дизель · Гибрид' }
   };
 
-  /* fixed: цена зависит от типа авто. hour: от 40 Br (нижняя граница нормочаса) */
+  /* fixed: цена зависит от типа авто. hour: от 40 BYN (нижняя граница нормочаса) */
   var WORKS = [
     { id: 'oil', group: 'fixed', name: 'Замена масла в двигателе', note: 'с масляным фильтром', price: { passenger: 35, commercial: 40, diesel: 40 } },
     { id: 'pads-front', group: 'fixed', name: 'Передние тормозные колодки', note: 'чистка механизма и смазка направляющих', price: { passenger: 40, commercial: 40, diesel: 40 } },
@@ -39,9 +39,9 @@
   function workRow(w) {
     var priceHtml;
     if (w.group === 'fixed') {
-      priceHtml = '<b>' + w.price[activeType] + ' <em>Br</em></b>';
+      priceHtml = '<b>' + w.price[activeType] + ' <em>BYN</em></b>';
     } else {
-      priceHtml = '<b>от ' + w.from + ' <em>Br</em></b>';
+      priceHtml = '<b>от ' + w.from + ' <em>BYN</em></b>';
     }
     var checked = selected.has(w.id) ? ' checked' : '';
     return '<label class="calc-item">' +
@@ -92,7 +92,7 @@
       var p = priceOf(w);
       total += p;
       if (isFrom(w)) hasFrom = true;
-      return '<li><span>' + w.name + '</span><b>' + (isFrom(w) ? 'от ' : '') + p + ' Br</b></li>';
+      return '<li><span>' + w.name + '</span><b>' + (isFrom(w) ? 'от ' : '') + p + ' BYN</b></li>';
     }).join('');
 
     totalEl.textContent = (hasFrom ? 'от ' : '') + total + ' BYN';
@@ -146,7 +146,7 @@
         var items = currentSelection();
         if (!items.length) return;
         var names = items.map(function (w) {
-          return w.name + ' (' + (isFrom(w) ? 'от ' : '') + priceOf(w) + ' Br)';
+          return w.name + ' (' + (isFrom(w) ? 'от ' : '') + priceOf(w) + ' BYN)';
         });
         var comment = $('#fComment');
         var typeField = $('#fType');
